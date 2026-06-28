@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="Candidate Directory">
+
+        <div class="slds-p-around_medium">
+
+            <lightning-input
+                type="search"
+                label="Search Candidate"
+                onchange={handleSearch}>
+            </lightning-input>
+
+        </div>
+
+        <lightning-datatable
+            key-field="Id"
+            data={filteredCandidates}
+            columns={columns}>
+        </lightning-datatable>
+
+    </lightning-card>
+</template>
